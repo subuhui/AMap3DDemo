@@ -1,0 +1,39 @@
+# Built artifacts
+bin
+gen
+out
+.gradle
+build/
+app/build/
+
+# IDE settings and files
+.idea
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings
+.factorypath
+
+# Local configuration files
+local.properties
+.DS_Store
+
+# Log files
+*.log
+
+# Captures
+captures/
+
+# External Native Build
+.externalNativeBuild
+.cxx
+
+# Key files
+*.jks
+*.keystore
+!debug.keystore
+
+# Google Services
+google-services.json
